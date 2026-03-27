@@ -41,4 +41,4 @@ print("Temperature is", temperature)
 print("Time: ", time)
 print("Sky Description: ", sky3)
 print(otherData)
-
+print(True)
